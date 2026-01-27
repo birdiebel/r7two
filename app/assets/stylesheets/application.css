@@ -13,3 +13,22 @@
  *= require_tree .
  *= require_self
  */
+
+ .test {
+   color: blue;
+ }
+ .demo {
+   font-weight: bold;
+ }
+ .highlight {
+   background-color: yellow;
+ }
+ .notice {
+   border: 1px solid green;
+ }
+ .alert {
+   border: 1px solid red;
+ }
+ .info {
+   font-style: italic;
+ }
